@@ -15,11 +15,11 @@
 */
 
 
-@define-color background-color #1C1E26;
-@define-color border-color #26BBD9;
-@define-color label #CBCED0;
-@define-color image #CBCED0;
-@define-color progress #FAC29A;
+@define-color background-color #F5F7FA;
+@define-color border-color #086388;
+@define-color label #2C3649;
+@define-color image #2C3649;
+@define-color progress #855C19;
 
 /* Cancel out Omarchy settings */
 window:not(:backdrop),

@@ -14,27 +14,27 @@
 *
 */
 
-@define-color background #1C1E26;
-@define-color foreground #CBCED0;
-@define-color accent #26BBD9;
+@define-color background #F5F7FA;
+@define-color foreground #2C3649;
+@define-color accent #086388;
 
 /* ANSI compatibility palette */
-@define-color base00 #1C1E26;
-@define-color base01 #E95678;
-@define-color base02 #29D398;
-@define-color base03 #FAC29A;
-@define-color base04 #26BBD9;
-@define-color base05 #EE64AC;
-@define-color base06 #59E1E3;
-@define-color base07 #CBCED0;
-@define-color base08 #6F6F70;
-@define-color base09 #EC6A88;
-@define-color base0A #3FDAA4;
-@define-color base0B #FBC3A7;
-@define-color base0C #3FC4DE;
-@define-color base0D #F075B5;
-@define-color base0E #6BE4E6;
-@define-color base0F #E3E6EE;
+@define-color base00 #F5F7FA;
+@define-color base01 #AE3C56;
+@define-color base02 #11694F;
+@define-color base03 #855C19;
+@define-color base04 #086388;
+@define-color base05 #973669;
+@define-color base06 #00696E;
+@define-color base07 #2C3649;
+@define-color base08 #616C7D;
+@define-color base09 #C03F61;
+@define-color base0A #087752;
+@define-color base0B #95611B;
+@define-color base0C #136F99;
+@define-color base0D #AF4076;
+@define-color base0E #08767B;
+@define-color base0F #192337;
 /*
 * _______/\\\\\_______/\\\\\\____________/\\\__                                                  
 *   _____/\\\///\\\____\////\\\___________\/\\\__                                                 

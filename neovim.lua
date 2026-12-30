@@ -8,38 +8,39 @@ return {
             transparent = false,
             colors = {
                 -- Background colors
-                bg = "#1C1E26",
-                bg_dark = "#15171D",
-                bg_highlight = "#2E303E",
+                bg = "#F5F7FA",
+                bg_dark = "#E8EDF3",
+                bg_highlight = "#CEE4EC",
 
                 -- Foreground colors
                 -- fg: Object properties, builtin types, builtin variables, member access, default text
-                fg = "#CBCED0",
+                fg = "#2C3649",
                 -- fg_dark: Inactive elements, statusline, secondary text
-                fg_dark = "#9DA0A2",
+                fg_dark = "#506073",
                 -- comment: Line highlight, gutter elements, disabled states
-                comment = "#6F6F70",
+                comment = "#616C7D",
 
                 -- Accent colors
                 -- red: Errors, diagnostics, tags, deletions, breakpoints
-                red = "#E95678",
+                red = "#AE3C56",
                 -- orange: Constants, numbers, current line number, git modifications
-                orange = "#EC6A88",
+                orange = "#C03F61",
                 -- yellow: Types, classes, constructors, warnings, numbers, booleans
-                yellow = "#FAC29A",
+                yellow = "#855C19",
                 -- green: Comments, strings, success states, git additions
-                green = "#29D398",
+                green = "#11694F",
                 -- cyan: Parameters, regex, preprocessor, hints, properties
-                cyan = "#59E1E3",
+                cyan = "#00696E",
                 -- blue: Functions, keywords, directories, links, info diagnostics
-                blue = "#26BBD9",
+                blue = "#086388",
                 -- purple: Storage keywords, special keywords, identifiers, namespaces
-                purple = "#EE64AC",
+                purple = "#973669",
                 -- magenta: Function declarations, exception handling, tags
-                magenta = "#F075B5",
+                magenta = "#AF4076",
             },
         },
         config = function(_, opts)
+            vim.o.background = "light"
             require("aether").setup(opts)
             vim.cmd.colorscheme("aether")
 

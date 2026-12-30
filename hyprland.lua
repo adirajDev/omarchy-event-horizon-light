@@ -1,10 +1,10 @@
 -- Omarchy Quattro native presentation, mirrored in hyprland.conf for 3.8.
 
 local activeBorderColor = {
-	colors = { "rgb(59E1E3)", "rgb(59E1E3)", "rgb(26BBD9)", "rgb(26BBD9)", "rgb(29D398)", "rgb(29D398)" },
+	colors = { "rgb(00696E)", "rgb(00696E)", "rgb(086388)", "rgb(086388)", "rgb(11694F)", "rgb(11694F)" },
 	angle = 45,
 }
-local inactiveBorderColor = "rgba(59E1E355)"
+local inactiveBorderColor = "rgba(00696E55)"
 
 hl.config({
 	general = {

@@ -1,11 +1,11 @@
-@define-color bg #1C1E26;
-@define-color fg #CBCED0;
-@define-color gray1 #29D398;
-@define-color gray2 #6F6F70;
-@define-color gray3 #26BBD9;
-@define-color gray4 #FAC29A;
-@define-color gray5 #EE64AC;
-@define-color fg_bright #CBCED0;
+@define-color bg #F5F7FA;
+@define-color fg #2C3649;
+@define-color gray1 #11694F;
+@define-color gray2 #616C7D;
+@define-color gray3 #086388;
+@define-color gray4 #855C19;
+@define-color gray5 #973669;
+@define-color fg_bright #F5F7FA;
 
 window {
     background-color: @bg;

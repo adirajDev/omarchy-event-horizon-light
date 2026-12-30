@@ -12,7 +12,7 @@
 *  dMP dMP  VMMMP" dMP dMP dMP dMMMMMP  VMMMP" dMP dMP    
 *                                                         
 *
-* @name Event Horizon Discord (Clean)
+* @name Event Horizon Light Discord (Clean)
 * @author @oldjobobo
 * @version 0.1.0
 * @description Event Horizon theme for Vencord
@@ -21,30 +21,30 @@
 @import url("https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&display=swap");
 
 :root {
-  /* Horizon Dark palette */
-  --color00: #1C1E26;
-  --color01: #E95678;
-  --color02: #29D398;
-  --color03: #FAC29A;
-  --color04: #26BBD9;
-  --color05: #EE64AC;
-  --color06: #59E1E3;
-  --color07: #CBCED0;
-  --color08: #6F6F70;
-  --color09: #EC6A88;
-  --color10: #3FDAA4;
-  --color11: #FBC3A7;
-  --color12: #3FC4DE;
-  --color13: #F075B5;
-  --color14: #6BE4E6;
-  --color15: #E3E6EE;
+  /* Event Horizon Light palette */
+  --color00: #F5F7FA;
+  --color01: #AE3C56;
+  --color02: #11694F;
+  --color03: #855C19;
+  --color04: #086388;
+  --color05: #973669;
+  --color06: #00696E;
+  --color07: #2C3649;
+  --color08: #616C7D;
+  --color09: #C03F61;
+  --color10: #087752;
+  --color11: #95611B;
+  --color12: #136F99;
+  --color13: #AF4076;
+  --color14: #08767B;
+  --color15: #192337;
 
   /* UI surfaces */
-  --eh-0: #16161c;
-  --eh-1: #1C1E26;
-  --eh-2: #232530;
-  --eh-3: #2e303e;
-  --eh-4: #6F6F70;
+  --eh-0: #E8EDF3;
+  --eh-1: #F5F7FA;
+  --eh-2: #FFFFFF;
+  --eh-3: #CEE4EC;
+  --eh-4: #616C7D;
   --eh-border: color-mix(in srgb, var(--eh-4) 45%, transparent);
   --eh-gap: 12px;
 
@@ -60,7 +60,9 @@
   --eh-letter-spacing: 0.35px;
 }
 
+.theme-light,
 .theme-dark,
+.theme-lighter,
 .theme-darker,
 .theme-midnight,
 .visual-refresh {
@@ -118,12 +120,12 @@
   --input-border-focus: var(--color13) !important;
 
   /* Buttons */
-  --button-filled-brand-background: color-mix(in srgb, var(--eh-accent) 65%, var(--eh-1)) !important;
-  --button-filled-brand-background-hover: color-mix(in srgb, var(--eh-accent) 75%, var(--eh-1)) !important;
+  --button-filled-brand-background: var(--eh-accent) !important;
+  --button-filled-brand-background-hover: color-mix(in srgb, var(--eh-accent) 85%, black) !important;
   --button-filled-brand-text: var(--eh-1) !important;
 
-  --button-positive-background: color-mix(in srgb, var(--eh-accent) 65%, var(--eh-1)) !important;
-  --button-positive-background-hover: color-mix(in srgb, var(--eh-accent) 75%, var(--eh-1)) !important;
+  --button-positive-background: var(--eh-accent) !important;
+  --button-positive-background-hover: color-mix(in srgb, var(--eh-accent) 85%, black) !important;
   --button-positive-text: var(--eh-1) !important;
 
   --button-secondary-background: var(--eh-3) !important;
@@ -131,7 +133,7 @@
   --button-secondary-text: var(--color07) !important;
 
   --button-danger-background: var(--eh-danger) !important;
-  --button-danger-background-hover: color-mix(in srgb, var(--eh-danger) 85%, white) !important;
+  --button-danger-background-hover: color-mix(in srgb, var(--eh-danger) 85%, black) !important;
   --button-danger-text: var(--eh-1) !important;
 
   /* Status */
@@ -146,7 +148,7 @@ body {
 
 /*--- Username Color ---*/
 [class*="username"] {
-  color: #59E1E3 !important;
+  color: #00696E !important;
 }
 
 /*--- Channel Row Accents ---*/
@@ -317,9 +319,9 @@ div#---new-messages-bar.divider__908e2.isUnread__908e2 .content__908e2 {
 div#---new-messages-bar.divider__908e2.isUnread__908e2 .unreadPill__908e2 {
   background-image: linear-gradient(
     120deg,
-    color-mix(in srgb, var(--color05) 55%, var(--eh-1)) 0%,
-    color-mix(in srgb, var(--color12) 55%, var(--eh-1)) 50%,
-    color-mix(in srgb, var(--color02) 45%, var(--eh-1)) 100%
+    color-mix(in srgb, var(--color05) 22%, var(--eh-1)) 0%,
+    color-mix(in srgb, var(--color12) 22%, var(--eh-1)) 50%,
+    color-mix(in srgb, var(--color02) 18%, var(--eh-1)) 100%
   ) !important;
   color: var(--color07) !important;
   border: 1px solid color-mix(in srgb, var(--color12) 55%, transparent) !important;
@@ -375,15 +377,17 @@ span[class*="mention"] span {
 }
 
 /*--- Inline @mention Pills ---*/
+.theme-light :is([class*="messageContent"], [class*="markup"]) [class*="mention"],
 .theme-dark :is([class*="messageContent"], [class*="markup"]) [class*="mention"],
+.theme-lighter :is([class*="messageContent"], [class*="markup"]) [class*="mention"],
 .theme-darker :is([class*="messageContent"], [class*="markup"]) [class*="mention"],
 .theme-midnight :is([class*="messageContent"], [class*="markup"]) [class*="mention"],
 .visual-refresh :is([class*="messageContent"], [class*="markup"]) [class*="mention"] {
   background-image: linear-gradient(
     120deg,
-    color-mix(in srgb, var(--color05) 55%, var(--eh-1)) 0%,
-    color-mix(in srgb, var(--color12) 55%, var(--eh-1)) 50%,
-    color-mix(in srgb, var(--color02) 45%, var(--eh-1)) 100%
+    color-mix(in srgb, var(--color05) 22%, var(--eh-1)) 0%,
+    color-mix(in srgb, var(--color12) 22%, var(--eh-1)) 50%,
+    color-mix(in srgb, var(--color02) 18%, var(--eh-1)) 100%
   ) !important;
   color: var(--color07) !important;
   border: 1px solid color-mix(in srgb, var(--color12) 55%, transparent) !important;
@@ -401,15 +405,17 @@ span[class*="mention"] span {
   text-shadow: 0 0 6px color-mix(in srgb, var(--color12) 40%, transparent) !important;
 }
 
+.theme-light :is([class*="messageContent"], [class*="markup"]) [class*="mention"]:hover,
 .theme-dark :is([class*="messageContent"], [class*="markup"]) [class*="mention"]:hover,
+.theme-lighter :is([class*="messageContent"], [class*="markup"]) [class*="mention"]:hover,
 .theme-darker :is([class*="messageContent"], [class*="markup"]) [class*="mention"]:hover,
 .theme-midnight :is([class*="messageContent"], [class*="markup"]) [class*="mention"]:hover,
 .visual-refresh :is([class*="messageContent"], [class*="markup"]) [class*="mention"]:hover {
   background-image: linear-gradient(
     120deg,
-    color-mix(in srgb, var(--color05) 70%, var(--eh-1)) 0%,
-    color-mix(in srgb, var(--color12) 70%, var(--eh-1)) 50%,
-    color-mix(in srgb, var(--color02) 60%, var(--eh-1)) 100%
+    color-mix(in srgb, var(--color05) 30%, var(--eh-1)) 0%,
+    color-mix(in srgb, var(--color12) 30%, var(--eh-1)) 50%,
+    color-mix(in srgb, var(--color02) 25%, var(--eh-1)) 100%
   ) !important;
   border-color: color-mix(in srgb, var(--color12) 75%, transparent) !important;
   box-shadow:

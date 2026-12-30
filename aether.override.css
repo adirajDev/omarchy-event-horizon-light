@@ -26,25 +26,25 @@
 
 
 /* Dynamic Color Palette */
-@define-color background #1C1E26;
-@define-color foreground #CBCED0;
+@define-color background #F5F7FA;
+@define-color foreground #2C3649;
 
-@define-color black #1C1E26;
-@define-color red #E95678;
-@define-color green #29D398;
-@define-color yellow #FAC29A;
-@define-color blue #26BBD9;
-@define-color magenta #EE64AC;
-@define-color cyan #59E1E3;
-@define-color white #CBCED0;
-@define-color bright_black #6F6F70;
-@define-color bright_red #EC6A88;
-@define-color bright_green #3FDAA4;
-@define-color bright_yellow #FBC3A7;
-@define-color bright_blue #3FC4DE;
-@define-color bright_magenta #F075B5;
-@define-color bright_cyan #6BE4E6;
-@define-color bright_white #E3E6EE;
+@define-color black #F5F7FA;
+@define-color red #AE3C56;
+@define-color green #11694F;
+@define-color yellow #855C19;
+@define-color blue #086388;
+@define-color magenta #973669;
+@define-color cyan #00696E;
+@define-color white #2C3649;
+@define-color bright_black #616C7D;
+@define-color bright_red #C03F61;
+@define-color bright_green #087752;
+@define-color bright_yellow #95611B;
+@define-color bright_blue #136F99;
+@define-color bright_magenta #AF4076;
+@define-color bright_cyan #08767B;
+@define-color bright_white #192337;
 
 /* Base GTK theme variables */
 @define-color theme_bg_color @background;
@@ -65,7 +65,7 @@
 
 /* Adwaita Color Overrides */
 @define-color accent_bg_color @blue;
-@define-color accent_fg_color @bright_white;
+@define-color accent_fg_color @background;
 @define-color accent_color @cyan;
 
 @define-color window_bg_color @background;
@@ -102,16 +102,16 @@
 @define-color dialog_fg_color @foreground;
 
 @define-color destructive_bg_color @red;
-@define-color destructive_fg_color @bright_white;
+@define-color destructive_fg_color @background;
 
 @define-color success_bg_color @green;
-@define-color success_fg_color @bright_white;
+@define-color success_fg_color @background;
 
 @define-color warning_bg_color @yellow;
-@define-color warning_fg_color @bright_white;
+@define-color warning_fg_color @background;
 
 @define-color error_bg_color @red;
-@define-color error_fg_color @bright_white;
+@define-color error_fg_color @background;
 
 @define-color borders alpha(@foreground, 0.15);
 

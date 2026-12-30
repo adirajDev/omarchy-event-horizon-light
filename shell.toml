@@ -4,11 +4,11 @@
 
 [bar]
 # Alpha companions (where present) range from 0 (invisible) to 1 (opaque).
-background       = "#1C1E26"
+background       = "#F5F7FA"
 background-alpha = 0.86
-text             = "#CBCED0"
+text             = "#2C3649"
 # Modules calling attention to themselves (recording, voxtype, alerts, updates)
-active           = "#E95678"
+active           = "#AE3C56"
 # Cross-axis size at font base-size 12. size-horizontal is the height of
 # top/bottom bars; size-vertical is the width of left/right bars. With
 # scale-with-font enabled, these grow/shrink with [font] base-size.
@@ -20,8 +20,8 @@ size-vertical    = 28
 # Shared Hyprland-derived border tokens. Surface sections reference these so
 # lock, notifications, popups, and menu-style cards stay aligned with the
 # current Hyprland active-border gradient.
-active-border            = "rgb(59E1E3) rgb(59E1E3) rgb(26BBD9) rgb(26BBD9) rgb(29D398) rgb(29D398) 45deg"
-active-border-foreground = "rgb(59E1E3) rgb(59E1E3) rgb(26BBD9) rgb(26BBD9) rgb(29D398) rgb(29D398) 45deg"
+active-border            = "rgb(00696E) rgb(00696E) rgb(086388) rgb(086388) rgb(11694F) rgb(11694F) 45deg"
+active-border-foreground = "rgb(00696E) rgb(00696E) rgb(086388) rgb(086388) rgb(11694F) rgb(11694F) 45deg"
 
 [controls]
 # Shared state tokens for interactive control chrome (buttons, dropdowns,
@@ -31,28 +31,28 @@ active-border-foreground = "rgb(59E1E3) rgb(59E1E3) rgb(26BBD9) rgb(26BBD9) rgb(
 # N, "Y X", "T X B", or "T R B L". Per-side keys like
 # normal-border-width-left override the list. Each *-border accepts either a
 # solid color or a Hyprland-style gradient, e.g. "rgba(...) rgba(...) 45deg".
-normal-color        = "#CBCED0"
+normal-color        = "#2C3649"
 normal-fill-alpha   = 0.04
-normal-border       = "#CBCED0"
+normal-border       = "#2C3649"
 normal-border-width = 1
 normal-border-alpha = 0.4
 
 # Hover-cursor: mouse hover and the panel keyboard cursor.
-hover-cursor-color        = "#DCDFE4"
+hover-cursor-color        = "#39465B"
 hover-cursor-fill-alpha   = 0.08
 hover-cursor-border       = "hyprland.active-border"
 hover-cursor-border-width = 1
 hover-cursor-border-alpha = 0.45
 
 # Focus: keyboard focus carries the full event-horizon gradient.
-focus-color        = "#E3E6EE"
+focus-color        = "#192337"
 focus-fill-alpha   = 0.10
 focus-border       = "hyprland.active-border"
 focus-border-width = 1
 focus-border-alpha = 0.85
 
 # Selected: persistent chosen/current state.
-selected-color        = "#E3E6EE"
+selected-color        = "#192337"
 selected-fill-alpha   = 0.16
 selected-border       = "hyprland.active-border"
 selected-border-width = 0
@@ -122,9 +122,9 @@ base-size = 12
 # Border accepts either a solid color or a Hyprland-style gradient. Border
 # widths accept one CSS-style scalar/list: N, "Y X", "T X B", or "T R B L";
 # individual border-width-top/right/bottom/left keys override the list.
-background       = "#1C1E26"
+background       = "#F5F7FA"
 background-alpha = 0.92
-text             = "#CBCED0"
+text             = "#2C3649"
 border           = "hyprland.active-border"
 border-alpha     = 1.0
 border-width     = 2
@@ -132,39 +132,39 @@ border-width     = 2
 [tooltip]
 # Hover tooltips across the bar, panels, and buttons. background-alpha of
 # 0.97 mirrors the legacy hard-coded tooltip opacity.
-background       = "#1C1E26"
+background       = "#F5F7FA"
 background-alpha = 0.97
-text             = "#CBCED0"
+text             = "#2C3649"
 border           = "hyprland.active-border-foreground"
 border-alpha     = 1.0
 
 [notifications]
-background       = "#1C1E26"
+background       = "#F5F7FA"
 background-alpha = 0.94
-text             = "#CBCED0"
+text             = "#2C3649"
 # Conventionally matches the Hyprland active-window border. Border accepts
 # either a solid color or the full active-border gradient.
 border           = "hyprland.active-border"
 border-alpha     = 1.0
 border-width     = 2
-countdown        = "#26BBD9"
+countdown        = "#086388"
 
 [launcher]
 # Same six tokens as [menu], applied to the launcher overlay. Alpha
 # companions go from 0 (invisible) to 1 (opaque). scrim is the full-screen
 # dim layer behind the card; background is the card itself. Defaults
 # mirror [menu] with the card at 0.95 to preserve the legacy translucency.
-background                = "#1C1E26"
+background                = "#F5F7FA"
 background-alpha          = 0.92
-text                      = "#CBCED0"
+text                      = "#2C3649"
 border                    = "hyprland.active-border"
 border-alpha              = 1.0
 border-width              = 2
-scrim                     = "#0E0F13"
+scrim                     = "#192337"
 scrim-alpha               = 0.56
-selected-background       = "#26BBD9"
+selected-background       = "#086388"
 selected-background-alpha = 0.14
-selected-text             = "#E3E6EE"
+selected-text             = "#192337"
 selected-border           = "hyprland.active-border"
 selected-border-alpha     = 0.8
 selected-border-width     = "0 0 1 0"
@@ -173,17 +173,17 @@ selected-border-width     = "0 0 1 0"
 # Cards, rows, and selected-row treatment. Alpha companions (where present)
 # go from 0 (invisible) to 1 (opaque). scrim is the full-screen dim layer
 # behind the card. Clipboard and emojis inherit these tokens.
-background                = "#1C1E26"
+background                = "#F5F7FA"
 background-alpha          = 0.94
-text                      = "#CBCED0"
+text                      = "#2C3649"
 border                    = "hyprland.active-border"
 border-alpha              = 1.0
 border-width              = 2
-scrim                     = "#0E0F13"
+scrim                     = "#192337"
 scrim-alpha               = 0.54
-selected-background       = "#26BBD9"
+selected-background       = "#086388"
 selected-background-alpha = 0.14
-selected-text             = "#E3E6EE"
+selected-text             = "#192337"
 selected-border           = "hyprland.active-border"
 selected-border-alpha     = 0.8
 selected-border-width     = "0 0 1 0"
@@ -194,17 +194,17 @@ selected-border-width     = "0 0 1 0"
 # text-error tints the lock icon, password text, and placeholder when
 # authentication fails. border-alpha applies to both border and
 # border-error (the two states are mutually exclusive in time).
-background       = "#1C1E26"
+background       = "#F5F7FA"
 background-alpha = 0.96
-text             = "#CBCED0"
-text-error       = "#E95678"
+text             = "#2C3649"
+text-error       = "#AE3C56"
 border           = "hyprland.active-border"
-border-error     = "#E95678"
+border-error     = "#AE3C56"
 border-alpha     = 1.0
-scrim            = "#0E0F13"
+scrim            = "#192337"
 scrim-alpha      = 0.62
 # accent is the lock-icon glyph color + text-selection tint.
-accent           = "#26BBD9"
+accent           = "#086388"
 
 [lock]
 # Lock screen password input. background/background-alpha control the
@@ -212,17 +212,17 @@ accent           = "#26BBD9"
 # through idle, typing/authenticating, and wrong-password states.
 # border-alpha applies to all three border states (they are mutually
 # exclusive in time).
-background       = "#1C1E26"
+background       = "#F5F7FA"
 background-alpha = 0.84
-text             = "#CBCED0"
-placeholder      = "#909296"
-text-error       = "#E95678"
+text             = "#2C3649"
+placeholder      = "#546378"
+text-error       = "#AE3C56"
 border           = "hyprland.active-border"
 border-active    = "hyprland.active-border"
-border-error     = "#E95678"
+border-error     = "#AE3C56"
 border-alpha     = 1.0
 # selection is the text-selection tint inside the input field.
-selection        = "#26BBD9"
+selection        = "#086388"
 selection-alpha  = 0.45
 
 [image-picker]
@@ -230,10 +230,10 @@ selection-alpha  = 0.45
 # the full-screen wash. Per-slice dim overlays and text outlines on top
 # of the scrim track the foundational background color directly.
 # unselected-border-alpha softens carousel slices that aren't selected.
-scrim                   = "#0E0F13"
+scrim                   = "#192337"
 scrim-alpha             = 0.64
-text                    = "#CBCED0"
-selected-border         = "#26BBD9"
+text                    = "#2C3649"
+selected-border         = "#086388"
 selected-border-alpha   = 1.0
-unselected-border       = "#CBCED0"
+unselected-border       = "#2C3649"
 unselected-border-alpha = 0.28

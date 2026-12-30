@@ -29,15 +29,15 @@ show_idle_bar_heads = 0
 waveform = 0
 
 [color]
-background = '#1C1E26'
-foreground = '#CBCED0'
+background = '#F5F7FA'
+foreground = '#2C3649'
 gradient = 1
-gradient_color_1 = '#59E1E3'
-gradient_color_2 = '#26BBD9'
-gradient_color_3 = '#29D398'
-gradient_color_4 = '#EE64AC'
-gradient_color_5 = '#E95678'
-gradient_color_6 = '#FAC29A'
+gradient_color_1 = '#00696E'
+gradient_color_2 = '#086388'
+gradient_color_3 = '#11694F'
+gradient_color_4 = '#973669'
+gradient_color_5 = '#AE3C56'
+gradient_color_6 = '#855C19'
 
 [smoothing]
 monstercat = 0

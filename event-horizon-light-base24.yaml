@@ -1,0 +1,36 @@
+system: "base24"
+name: "Event Horizon Light"
+slug: "event-horizon-light"
+author: "Michaël Ball; Base24 extension by OldJobobo"
+variant: "light"
+
+palette:
+  # --- horizon event-depth neutral ramp ---
+  base00: "#F5F7FA" # Event Void      - default background
+  base01: "#FFFFFF" # Orbital Shadow   - lighter background
+  base02: "#CEE4EC" # Gravity Well     - selection background
+  base03: "#616C7D" # Signal Ash       - comments / muted text
+  base04: "#506073" # Lunar Dust       - dark foreground
+  base05: "#2C3649" # Starlight        - default foreground
+  base06: "#39465B" # Ion Glow         - light foreground
+  base07: "#192337" # White Horizon    - brightest foreground
+
+  # --- terminal-spectrum accents ---
+  base08: "#AE3C56" # Flare Coral      - red / error
+  base09: "#A14F26" # Reentry Peach    - orange / warning
+  base0A: "#855C19" # Solar Sand       - yellow
+  base0B: "#11694F" # Aurora Green     - green
+  base0C: "#00696E" # Plasma Cyan      - cyan
+  base0D: "#086388" # Event Blue       - blue
+  base0E: "#973669" # Nebula Pink      - purple
+  base0F: "#824A40" # Meteor Rose      - brown / special
+
+  # --- base24 extension ---
+  base10: "#E8EDF3" # Deep Orbit       - darker background
+  base11: "#DAE2EB" # Singularity      - darkest background
+  base12: "#C03F61" # Flare Bloom      - bright red
+  base13: "#95611B" # Solar Flash      - bright orange / yellow
+  base14: "#087752" # Aurora Burst     - bright green
+  base15: "#08767B" # Plasma Arc       - bright cyan
+  base16: "#136F99" # Horizon Pulse    - bright blue
+  base17: "#AF4076" # Nebula Bloom     - bright purple

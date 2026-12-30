@@ -178,7 +178,7 @@
         "months": "{}",
         "weeks": "W{}",
         "weekdays": "{}",
-        "today": "<span color='#ffead3'><b>{}</b></span>",
+        "today": "<span color='#855C19'><b>{}</b></span>",
       },
     },
 

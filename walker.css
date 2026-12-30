@@ -14,12 +14,12 @@
 */
 
 
-@define-color selected-text #26BBD9;
-@define-color text #CBCED0;
-@define-color base #1C1E26;
-@define-color border #26BBD9;
-@define-color foreground #CBCED0;
-@define-color background #1C1E26;
+@define-color selected-text #086388;
+@define-color text #2C3649;
+@define-color base #F5F7FA;
+@define-color border #086388;
+@define-color foreground #2C3649;
+@define-color background #F5F7FA;
 
 window {
   background-color: transparent;

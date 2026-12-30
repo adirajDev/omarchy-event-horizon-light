@@ -1,26 +1,26 @@
-name: Aether
-accent: "#26BBD9"
-cursor: "#26BBD9"
-background: "#1C1E26"
-foreground: "#CBCED0"
-details: darker
+name: Event Horizon Light
+accent: "#086388"
+cursor: "#086388"
+background: "#F5F7FA"
+foreground: "#2C3649"
+details: lighter
 
 terminal_colors:
   normal:
-    black:   "#1C1E26"
-    red:     "#E95678"
-    green:   "#29D398"
-    yellow:  "#FAC29A"
-    blue:    "#26BBD9"
-    magenta: "#EE64AC"
-    cyan:    "#59E1E3"
-    white:   "#CBCED0"
+    black:   "#F5F7FA"
+    red:     "#AE3C56"
+    green:   "#11694F"
+    yellow:  "#855C19"
+    blue:    "#086388"
+    magenta: "#973669"
+    cyan:    "#00696E"
+    white:   "#2C3649"
   bright:
-    black:   "#6F6F70"
-    red:     "#EC6A88"
-    green:   "#3FDAA4"
-    yellow:  "#FBC3A7"
-    blue:    "#3FC4DE"
-    magenta: "#F075B5"
-    cyan:    "#6BE4E6"
-    white:   "#E3E6EE"
+    black:   "#616C7D"
+    red:     "#C03F61"
+    green:   "#087752"
+    yellow:  "#95611B"
+    blue:    "#136F99"
+    magenta: "#AF4076"
+    cyan:    "#08767B"
+    white:   "#192337"
